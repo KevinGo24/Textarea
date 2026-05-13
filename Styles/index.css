@@ -75,4 +75,27 @@ button:hover{
 
 textarea{
     resize: none;
+    background: transparent;
+    font-size: 20px;
+    padding: 10px;
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    border: none;
+}
+
+textarea::-webkit-scrollbar{
+    width: 5px;
+}
+
+textarea::-webkit-scrollbar-track{
+    border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb{
+    background: black;
+    border-radius: 10px;
+}
+
+textarea::-webkit-scrollbar-thumb:hover{
+    background: gray;
 }

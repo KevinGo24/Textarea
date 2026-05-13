@@ -1,12 +1,15 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Text tarea</title>
-    <link rel="stylesheet" href="/Styles/index.css">
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Text tarea</title>
+        <link rel="stylesheet" href="/Styles/index.css">
+    </head>
 <body>
+    <script src="/Scripts/index.js"></script>
+    <script src="/Scripts/delete.js"></script>
+    <script src="/Scripts/update.js"></script>
     <div class="content">
 
         <main class="container">
@@ -26,13 +29,13 @@
         <section class="right_side">
 
             <section class="section_buttons">
-                <button id="Btn_update">Actualizar informacion</button>
-                <button id="Btn_views">Mostrar Resultados</button>
-                <button id="Btn_delete">Eliminar Registro</button>
+                <button id="Btn_update" onclick="actualizar()">Actualizar informacion</button>
+                <button id="Btn_views" onclick="mostrar()">Mostrar Resultados</button>
+                <button id="Btn_delete" onclick="eliminar()">Eliminar Registro</button>
             </section>
-
+            
             <section class="section_tarea">
-                <textarea></textarea>
+                <textarea id="textarea" readonly></textarea>
             </section>
 
         </section>
